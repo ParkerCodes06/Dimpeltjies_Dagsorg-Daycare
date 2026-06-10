@@ -58,6 +58,10 @@ export default function Footer() {
         <div className="container">
           <p>&copy; {new Date().getFullYear()} {t.rights}</p>
           <p className="footer-bottom-tagline">{t.tagline}</p>
+          <p className="footer-made-by">
+            Made by{' '}
+            <a href="mailto:senyokod@gmail.com" className="footer-made-link">ParkerDoesIT</a>
+          </p>
         </div>
       </div>
     </footer>

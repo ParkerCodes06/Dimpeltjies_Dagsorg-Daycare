@@ -157,6 +157,23 @@
   animation: heartbeat 1.5s ease-in-out infinite;
 }
 
+.footer-made-by {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.footer-made-link {
+  color: var(--primary-light);
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.footer-made-link:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
 @keyframes heartbeat {
   0%, 100% { transform: scale(1); }
   50% { transform: scale(1.2); }
