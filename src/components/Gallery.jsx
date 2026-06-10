@@ -1,4 +1,5 @@
 import { useState, useEffect, useCallback } from 'react'
+import { useLanguage } from '../LanguageContext'
 import './Gallery.css'
 
 const galleryImages = [
@@ -13,6 +14,7 @@ const galleryImages = [
 ]
 
 export default function Gallery() {
+  const { lang } = useLanguage()
   const [lightboxOpen, setLightboxOpen] = useState(false)
   const [currentIdx, setCurrentIdx] = useState(0)
 
@@ -27,13 +29,8 @@ export default function Gallery() {
     document.body.style.overflow = ''
   }, [])
 
-  const goNext = useCallback(() => {
-    setCurrentIdx((prev) => (prev + 1) % galleryImages.length)
-  }, [])
-
-  const goPrev = useCallback(() => {
-    setCurrentIdx((prev) => (prev - 1 + galleryImages.length) % galleryImages.length)
-  }, [])
+  const goNext = useCallback(() => setCurrentIdx((prev) => (prev + 1) % galleryImages.length), [])
+  const goPrev = useCallback(() => setCurrentIdx((prev) => (prev - 1 + galleryImages.length) % galleryImages.length), [])
 
   useEffect(() => {
     if (!lightboxOpen) return
@@ -49,10 +46,10 @@ export default function Gallery() {
   return (
     <section className="section gallery">
       <div className="container">
-        <h5 className="section-label reveal">Memories</h5>
-        <h2 className="section-title reveal">Our Fun Gallery</h2>
+        <h5 className="section-label reveal">{lang === 'en' ? 'Memories' : 'Herinneringe'}</h5>
+        <h2 className="section-title reveal">{lang === 'en' ? 'Our Fun Gallery' : 'Ons Pret Galery'}</h2>
         <p className="section-subtitle reveal">
-          A glimpse into the joyful moments and activities at Injabulo-Thabo.
+          {lang === 'en' ? 'A glimpse into the joyful moments and activities at Dimpeltjies.' : 'n Kykie na die vreugdevolle oomblikke en aktiwiteite by Dimpeltjies.'}
         </p>
         <div className="gallery-grid">
           {galleryImages.map((img, i) => (
@@ -73,7 +70,6 @@ export default function Gallery() {
         </div>
       </div>
 
-      {/* Lightbox */}
       {lightboxOpen && (
         <div className="lightbox" onClick={closeLightbox}>
           <button className="lightbox-close" onClick={closeLightbox} aria-label="Close">
@@ -86,12 +82,7 @@ export default function Gallery() {
               <polyline points="15 18 9 12 15 6"/>
             </svg>
           </button>
-          <img
-            className="lightbox-img"
-            src={galleryImages[currentIdx].src}
-            alt={galleryImages[currentIdx].alt}
-            onClick={(e) => e.stopPropagation()}
-          />
+          <img className="lightbox-img" src={galleryImages[currentIdx].src} alt={galleryImages[currentIdx].alt} onClick={(e) => e.stopPropagation()} />
           <button className="lightbox-nav lightbox-next" onClick={(e) => { e.stopPropagation(); goNext() }} aria-label="Next">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
               <polyline points="9 18 15 12 9 6"/>

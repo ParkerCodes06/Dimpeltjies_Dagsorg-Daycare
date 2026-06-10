@@ -9,7 +9,7 @@
 }
 
 .blog-card {
-  background: var(--cream-light);
+  background: var(--pink-light);
   border-radius: var(--radius);
   overflow: hidden;
   transition: var(--transition);
@@ -21,8 +21,8 @@
 }
 
 .blog-date {
-  background: var(--gold);
-  color: var(--chocolate);
+  background: var(--primary);
+  color: var(--text-light);
   font-family: var(--font-display);
   font-weight: 700;
   font-size: 0.85rem;
@@ -56,7 +56,7 @@
   font-size: 1.1rem;
   font-weight: 700;
   margin-bottom: 10px;
-  color: var(--chocolate);
+  color: var(--text-dark);
 }
 
 .blog-desc {
@@ -69,7 +69,7 @@
 .blog-readmore {
   background: none;
   border: none;
-  color: var(--gold);
+  color: var(--primary);
   font-family: var(--font-body);
   font-weight: 700;
   font-size: 0.85rem;
@@ -83,7 +83,7 @@
 }
 
 .blog-readmore:hover {
-  color: var(--gold-dark);
+  color: var(--primary-dark);
 }
 
 .blog-meta {
@@ -92,7 +92,7 @@
   font-size: 0.8rem;
   color: var(--text-muted);
   padding-top: 12px;
-  border-top: 1px solid rgba(62, 39, 35, 0.08);
+  border-top: 1px solid rgba(75, 123, 120, 0.08);
 }
 
 .blog-meta span {

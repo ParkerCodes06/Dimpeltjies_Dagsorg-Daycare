@@ -8,7 +8,7 @@
   overflow: hidden;
   position: relative;
   border-radius: var(--radius);
-  background: var(--cream-light);
+  background: var(--pink-light);
   padding: 0;
   box-shadow: var(--shadow);
 }
@@ -27,7 +27,7 @@
 
 .testimonial-quote {
   font-size: 4rem;
-  color: var(--gold);
+  color: var(--primary);
   font-family: Georgia, serif;
   line-height: 0.8;
   display: block;
@@ -54,8 +54,8 @@
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  background: var(--gold);
-  color: var(--chocolate);
+  background: var(--primary);
+  color: var(--text-light);
   font-family: var(--font-display);
   font-weight: 700;
   font-size: 0.9rem;
@@ -69,7 +69,7 @@
   display: block;
   font-family: var(--font-display);
   font-size: 1rem;
-  color: var(--chocolate);
+  color: var(--text-dark);
 }
 
 .testimonial-author span {
@@ -91,15 +91,15 @@
   align-items: center;
   justify-content: center;
   box-shadow: var(--shadow);
-  color: var(--chocolate);
+  color: var(--text-dark);
   transition: var(--transition);
   z-index: 2;
 }
 
 .testimonial-arrow:hover {
-  background: var(--gold);
-  color: var(--chocolate);
-  box-shadow: var(--shadow-gold);
+  background: var(--primary);
+  color: var(--text-light);
+  box-shadow: var(--shadow-primary);
 }
 
 .arrow-left { left: -10px; }
@@ -116,19 +116,19 @@
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: var(--cream);
+  background: var(--pink-light);
   border: none;
   cursor: pointer;
   transition: var(--transition);
 }
 
 .dot.active {
-  background: var(--gold);
+  background: var(--primary);
   transform: scale(1.3);
 }
 
 .dot:hover {
-  background: var(--gold-light);
+  background: var(--yellow);
 }
 
 @media (max-width: 768px) {

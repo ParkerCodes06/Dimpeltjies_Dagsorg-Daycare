@@ -21,7 +21,7 @@
   gap: 16px;
   align-items: flex-start;
   padding: 16px 20px;
-  background: var(--cream-light);
+  background: var(--pink-light);
   border-radius: var(--radius-sm);
   transition: var(--transition);
 }
@@ -35,7 +35,7 @@
   font-family: var(--font-display);
   font-size: 1rem;
   font-weight: 700;
-  color: var(--chocolate);
+  color: var(--text-dark);
   margin-bottom: 2px;
 }
 
@@ -46,7 +46,7 @@
 }
 
 .contact-item a:hover {
-  color: var(--gold);
+  color: var(--primary);
 }
 
 /* Form */
@@ -58,12 +58,12 @@
   flex-direction: column;
   gap: 16px;
   box-shadow: var(--shadow);
-  border: 1px solid var(--cream);
+  border: 1px solid var(--pink-light);
 }
 
 .form-success {
-  background: var(--cream);
-  color: var(--chocolate);
+  background: var(--pink-light);
+  color: var(--text-dark);
   padding: 14px 20px;
   border-radius: var(--radius-sm);
   font-weight: 600;
@@ -71,7 +71,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  border-left: 4px solid var(--gold);
+  border-left: 4px solid var(--primary);
   animation: slideDown 0.4s ease;
 }
 
@@ -96,7 +96,7 @@
 .contact-form textarea {
   width: 100%;
   padding: 14px 18px;
-  border: 2px solid var(--cream);
+  border: 2px solid var(--pink-light);
   border-radius: var(--radius-sm);
   font-size: 0.95rem;
   font-family: var(--font-body);
@@ -107,8 +107,8 @@
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-  border-color: var(--gold);
-  box-shadow: 0 0 0 4px rgba(245, 166, 35, 0.1);
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(77, 182, 172, 0.1);
   background: var(--bg-white);
 }
 
@@ -133,7 +133,7 @@
 
 .form-checkbox input {
   width: auto;
-  accent-color: var(--gold);
+  accent-color: var(--primary);
 }
 
 /* FAQ */
@@ -159,8 +159,8 @@
 }
 
 .faq-item.faq-open {
-  border-color: var(--gold-light);
-  box-shadow: var(--shadow-gold);
+  border-color: var(--yellow);
+  box-shadow: var(--shadow-primary);
 }
 
 .faq-question {
@@ -175,17 +175,17 @@
   font-family: var(--font-body);
   font-size: 1rem;
   font-weight: 600;
-  color: var(--chocolate);
+  color: var(--text-dark);
   text-align: left;
   transition: var(--transition);
 }
 
 .faq-question:hover {
-  color: var(--gold);
+  color: var(--primary);
 }
 
 .faq-question svg {
-  color: var(--gold);
+  color: var(--primary);
   flex-shrink: 0;
 }
 

@@ -1,40 +1,32 @@
 import { useState, useEffect, useCallback } from 'react'
+import { useLanguage } from '../LanguageContext'
+import translations from '../i18n'
 import './Testimonials.css'
 
-const testimonials = [
-  {
-    text: 'Injabulo-Thabo has been a blessing for our family. My little one has grown so much socially and academically. The teachers truly care!',
-    name: 'Mrs. Dlamini',
-    child: 'Mother of Andile, age 4',
-  },
-  {
-    text: 'The warm environment and structured programs are amazing. My daughter loves going to school every day. Thank you for the wonderful care!',
-    name: 'Mr. Mokoena',
-    child: 'Father of Lerato, age 3',
-  },
-  {
-    text: 'I am so impressed with the progress my son has made since joining. The staff are professional, loving, and so dedicated. Highly recommend!',
-    name: 'Ms. Nkosi',
-    child: 'Mother of Sipho, age 5',
-  },
-  {
-    text: 'The transportation service gives me peace of mind. Knowing my child is safe and happy at Injabulo-Thabo makes my work day so much easier.',
-    name: 'Mr. Van der Merwe',
-    child: 'Father of Emma, age 2',
-  },
-]
+const testimonials = {
+  en: [
+    { text: 'Dimpeltjies has been a blessing for our family. My little one has grown so much socially and academically. The teachers truly care!', name: 'Mrs. Botha', child: 'Mother of Emma, age 4' },
+    { text: 'The warm environment and structured programs are amazing. My daughter loves going to school every day.', name: 'Mr. Pretorius', child: 'Father of Mia, age 3' },
+    { text: 'I am so impressed with the progress my son has made since joining. The staff are professional, loving, and so dedicated.', name: 'Ms. du Plessis', child: 'Mother of Daniel, age 5' },
+    { text: 'The Afrikaans & English learning environment is exactly what we wanted for our child. Highly recommend Dimpeltjies!', name: 'Mr. van Wyk', child: 'Father of Lien, age 2' },
+  ],
+  af: [
+    { text: 'Dimpeltjies is n seën vir ons gesin. My kleintjie het so baie gegroei, beide sosiaal en akademies. Die onderwysers gee regtig om!', name: 'Mev. Botha', child: 'Ma van Emma, 4 jaar' },
+    { text: 'Die warm omgewing en gestruktureerde programme is wonderlik. My dogter hou daarvan om elke dag skool toe te gaan.', name: 'Mnr. Pretorius', child: 'Pa van Mia, 3 jaar' },
+    { text: 'Ek is so beïndruk met die vordering wat my seun gemaak het. Die personeel is professioneel, liefdevol en toegewyd.', name: 'Me. du Plessis', child: 'Ma van Daniel, 5 jaar' },
+    { text: 'Die Afrikaans & Engels leeromgewing is presies wat ons vir ons kind wou hê. Dimpeltjies word sterk aanbeveel!', name: 'Mnr. van Wyk', child: 'Pa van Lien, 2 jaar' },
+  ],
+}
 
 export default function Testimonials() {
+  const { lang } = useLanguage()
+  const t = translations[lang].testimonials
+  const items = testimonials[lang]
   const [current, setCurrent] = useState(0)
   const [isPaused, setIsPaused] = useState(false)
 
-  const next = useCallback(() => {
-    setCurrent((prev) => (prev + 1) % testimonials.length)
-  }, [])
-
-  const prev = useCallback(() => {
-    setCurrent((prev) => (prev - 1 + testimonials.length) % testimonials.length)
-  }, [])
+  const next = useCallback(() => setCurrent((prev) => (prev + 1) % items.length), [items.length])
+  const prev = useCallback(() => setCurrent((prev) => (prev - 1 + items.length) % items.length), [items.length])
 
   useEffect(() => {
     if (isPaused) return
@@ -45,11 +37,9 @@ export default function Testimonials() {
   return (
     <section className="section testimonials">
       <div className="container">
-        <h5 className="section-label reveal">What Parents Say</h5>
-        <h2 className="section-title reveal">Trusted by Families</h2>
-        <p className="section-subtitle reveal">
-          Hear from the parents who trust us with their little ones every day.
-        </p>
+        <h5 className="section-label reveal">{t.label}</h5>
+        <h2 className="section-title reveal">{t.title}</h2>
+        <p className="section-subtitle reveal">{t.subtitle}</p>
 
         <div
           className="testimonial-carousel reveal"
@@ -57,7 +47,7 @@ export default function Testimonials() {
           onMouseLeave={() => setIsPaused(false)}
         >
           <div className="testimonial-track" style={{ transform: `translateX(-${current * 100}%)` }}>
-            {testimonials.map((t, i) => (
+            {items.map((t, i) => (
               <div key={i} className="testimonial-slide">
                 <span className="testimonial-quote">"</span>
                 <p className="testimonial-text">{t.text}</p>
@@ -87,7 +77,7 @@ export default function Testimonials() {
         </div>
 
         <div className="testimonial-dots">
-          {testimonials.map((_, i) => (
+          {items.map((_, i) => (
             <button
               key={i}
               className={`dot ${current === i ? 'active' : ''}`}

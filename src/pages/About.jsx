@@ -1,73 +1,57 @@
 import { Link } from 'react-router-dom'
-import Team from '../components/Team'
+import { useLanguage } from '../LanguageContext'
+import translations from '../i18n'
 import Testimonials from '../components/Testimonials'
 import './About.css'
 
-const timeline = [
-  { year: '2016', event: 'Injabulo-Thabo opened its doors with 8 children.' },
-  { year: '2018', event: 'Expanded to include after-care and holiday programs.' },
-  { year: '2021', event: 'Celebrated 50+ enrolled children milestone.' },
-  { year: '2023', event: 'Renovated playground and added new learning resources.' },
-  { year: '2025', event: 'Recognized as a trusted early childhood development center.' },
-]
-
-const counters = [
-  { label: 'Years of Excellence', target: 12, suffix: '+' },
-  { label: 'Happy Children', target: 250, suffix: '+' },
-  { label: 'Qualified Staff', target: 28, suffix: '' },
-  { label: 'Fun Activities', target: 15, suffix: '+' },
-]
-
 export default function About() {
+  const { lang } = useLanguage()
+  const t = translations[lang].about
+
+  const timeline = [
+    { year: '2023', event: lang === 'en' ? 'Dimpeltjies Dagsorg opened its doors in Flora Park, Polokwane.' : 'Dimpeltjies Dagsorg het sy deure in Flora Park, Polokwane geopen.' },
+    { year: '2024', event: lang === 'en' ? 'Expanded programs and welcomed more families to the Dimpeltjies family.' : 'Programme uitgebrei en meer gesinne by die Dimpeltjies-familie verwelkom.' },
+    { year: '2025', event: lang === 'en' ? 'Growing strong with a loving community and enriched learning environment.' : 'Groei sterk met n liefdevolle gemeenskap en verrykte leeromgewing.' },
+  ]
+
   return (
     <>
       <section className="page-hero">
         <div className="container">
-          <h1>About Us</h1>
-          <p className="breadcrumb"><Link to="/">Home</Link> <span className="breadcrumb-sep">›</span> About</p>
+          <h1>{lang === 'en' ? 'About Us' : 'Oor Ons'}</h1>
+          <p className="breadcrumb"><Link to="/">{translations[lang].nav.home}</Link> <span className="breadcrumb-sep">›</span> {translations[lang].nav.about}</p>
         </div>
       </section>
 
       <section className="section about-intro">
         <div className="container about-intro-grid">
           <div className="about-intro-content">
-            <h5 className="section-label reveal-left">Who We Are</h5>
+            <h5 className="section-label reveal-left">{t.whoWeAre}</h5>
             <h2 className="section-title reveal-left" style={{ textAlign: 'left' }}>
-              Welcome to Injabulo-Thabo<br />
-              <span style={{ color: 'var(--gold)' }}>Day Care Center</span>
+              {t.welcomeTitle}<br />
+              <span style={{ color: 'var(--primary)' }}>{t.welcomeSub}</span>
             </h2>
-            <p className="reveal-left">
-              Injabulo-Thabo Day Care Center is based in Braamfischerville, Roodepoort. We were founded
-              with a mission to provide quality early childhood education and sow seeds of
-              knowledge in a warm, loving environment. We cater for children from 0–6 years.
-            </p>
-            <p className="reveal-left">
-              Our name, <strong>Injabulo-Thabo</strong>, means <em>"Joy and Happiness"</em> —
-              because every child deserves to learn, play, and grow in joy.
-            </p>
+            <p className="reveal-left">{t.desc1}</p>
+            <p className="reveal-left">{t.desc2}</p>
             <ul className="about-features reveal-left">
-              <li>Safe Transportation</li>
-              <li>Nutritious Meals</li>
-              <li>Outdoor Play</li>
-              <li>Loving Care</li>
+              {t.highlights.map((h) => <li key={h}>{h}</li>)}
             </ul>
           </div>
           <div className="about-intro-img reveal-right">
             <div className="about-img-frame">
               <img
                 src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=600&q=80&auto=format"
-                alt="About Injabulo-Thabo"
+                alt="About Dimpeltjies"
               />
             </div>
           </div>
         </div>
       </section>
 
-      {/* Timeline */}
-      <section className="section about-timeline" style={{ background: 'var(--cream-light)' }}>
+      <section className="section about-timeline" style={{ background: 'var(--pink-light)' }}>
         <div className="container">
-          <h5 className="section-label reveal">Our Journey</h5>
-          <h2 className="section-title reveal">How We Grew</h2>
+          <h5 className="section-label reveal">{t.journey}</h5>
+          <h2 className="section-title reveal">{t.howWeGrew}</h2>
           <div className="timeline">
             {timeline.map((t, i) => (
               <div key={t.year} className={`timeline-item reveal ${i % 2 === 0 ? 'timeline-left' : 'timeline-right'}`}>
@@ -82,29 +66,25 @@ export default function About() {
         </div>
       </section>
 
-      {/* Why Us */}
       <section className="section about-why">
         <div className="container">
-          <h5 className="section-label reveal">Why Choose Us?</h5>
-          <h2 className="section-title reveal">We Are the Best Choice for Your Child</h2>
-          <p className="section-subtitle reveal">
-            At Injabulo-Thabo, we strive to nurture future leaders with love, care, and quality education.
-          </p>
+          <h5 className="section-label reveal">{t.whyUs}</h5>
+          <h2 className="section-title reveal">{t.whyUsTitle}</h2>
+          <p className="section-subtitle reveal">{t.whyUsSub}</p>
           <div className="about-why-grid">
             <div className="about-why-card reveal-left">
-              <h3>Well Trained Professionals</h3>
-              <p>Our staff are qualified, experienced, and passionate about early childhood development.</p>
+              <h3>{t.reason1Title}</h3>
+              <p>{t.reason1Desc}</p>
             </div>
             <div className="about-why-card reveal-right">
-              <h3>Awesome Infrastructure</h3>
-              <p>Safe, clean, and stimulating environment designed for children to learn and grow.</p>
+              <h3>{t.reason2Title}</h3>
+              <p>{t.reason2Desc}</p>
             </div>
           </div>
         </div>
       </section>
 
       <Testimonials />
-      <Team />
     </>
   )
 }

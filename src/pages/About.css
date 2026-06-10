@@ -1,5 +1,5 @@
 .page-hero {
-  background: linear-gradient(135deg, var(--cream), var(--gold-light));
+  background: linear-gradient(135deg, var(--pink-light), var(--yellow));
   padding: 60px 0;
   text-align: center;
   position: relative;
@@ -13,14 +13,14 @@
   left: 0;
   right: 0;
   height: 4px;
-  background: var(--gold);
+  background: var(--primary);
 }
 
 .page-hero h1 {
   font-family: var(--font-display);
   font-size: 2.8rem;
   font-weight: 700;
-  color: var(--chocolate);
+  color: var(--text-dark);
   margin-bottom: 6px;
 }
 
@@ -30,7 +30,7 @@
 }
 
 .breadcrumb a {
-  color: var(--gold);
+  color: var(--primary);
   font-weight: 600;
 }
 
@@ -62,11 +62,11 @@
 
 .about-features li {
   padding: 12px 18px;
-  background: var(--cream);
+  background: var(--pink-light);
   border-radius: var(--radius-sm);
   font-weight: 600;
   font-size: 0.9rem;
-  color: var(--chocolate);
+  color: var(--text-dark);
 }
 
 .about-img-frame {
@@ -85,7 +85,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(245, 166, 35, 0.2), transparent);
+  background: linear-gradient(135deg, rgba(77, 182, 172, 0.2), transparent);
   pointer-events: none;
 }
 
@@ -105,7 +105,7 @@
   top: 0;
   bottom: 0;
   width: 3px;
-  background: linear-gradient(to bottom, var(--gold), var(--chocolate));
+  background: linear-gradient(to bottom, var(--primary), var(--text-dark));
   border-radius: 2px;
 }
 
@@ -131,7 +131,7 @@
   width: 18px;
   height: 18px;
   border-radius: 50%;
-  background: var(--gold);
+  background: var(--primary);
   border: 4px solid var(--bg-white);
   box-shadow: var(--shadow);
   z-index: 1;
@@ -143,7 +143,7 @@
   padding: 20px 24px;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
-  border-left: 4px solid var(--gold);
+  border-left: 4px solid var(--primary);
   transition: var(--transition);
 }
 
@@ -156,7 +156,7 @@
   font-family: var(--font-display);
   font-weight: 700;
   font-size: 1.2rem;
-  color: var(--gold);
+  color: var(--primary);
   display: block;
   margin-bottom: 4px;
 }
@@ -175,7 +175,7 @@
 }
 
 .about-why-card {
-  background: var(--cream-light);
+  background: var(--pink-light);
   padding: 36px 30px;
   border-radius: var(--radius);
   text-align: center;
@@ -185,7 +185,7 @@
 }
 
 .about-why-card:hover {
-  border-color: var(--gold-light);
+  border-color: var(--yellow);
   transform: translateY(-5px);
   box-shadow: var(--shadow-lg);
 }
@@ -194,7 +194,7 @@
   font-family: var(--font-display);
   font-size: 1.15rem;
   margin-bottom: 10px;
-  color: var(--chocolate);
+  color: var(--text-dark);
 }
 
 .about-why-card p {

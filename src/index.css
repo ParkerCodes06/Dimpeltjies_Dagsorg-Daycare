@@ -7,22 +7,22 @@
 }
 
 :root {
-  --gold: #F5A623;
-  --gold-light: #FFD54F;
-  --gold-dark: #E8920C;
-  --chocolate: #3E2723;
-  --chocolate-light: #5D4037;
-  --chocolate-muted: #795548;
-  --cream: #FFF8E1;
-  --cream-light: #FFFBEF;
-  --bg-warm: #FFFDF5;
+  --primary: #4DB6AC;
+  --primary-dark: #00897B;
+  --primary-light: #B2DFDB;
+  --pink: #F48FB1;
+  --pink-light: #FCE4EC;
+  --pink-dark: #EC407A;
+  --yellow: #FFD54F;
+  --yellow-light: #FFF9C4;
+  --bg-warm: #F5F9FA;
   --bg-white: #FFFFFF;
-  --text-dark: #2C1810;
-  --text-muted: #6D4C41;
+  --text-dark: #1B3B3A;
+  --text-muted: #4B7B78;
   --text-light: #FFFFFF;
-  --shadow: 0 4px 12px rgba(62, 39, 35, 0.1);
-  --shadow-lg: 0 12px 40px rgba(62, 39, 35, 0.15);
-  --shadow-gold: 0 4px 20px rgba(245, 166, 35, 0.3);
+  --shadow: 0 4px 12px rgba(77, 182, 172, 0.12);
+  --shadow-lg: 0 12px 40px rgba(77, 182, 172, 0.18);
+  --shadow-primary: 0 4px 20px rgba(77, 182, 172, 0.3);
   --radius: 16px;
   --radius-sm: 8px;
   --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -60,8 +60,8 @@ ul {
 }
 
 ::selection {
-  background: var(--gold);
-  color: var(--chocolate);
+  background: var(--primary);
+  color: var(--text-light);
 }
 
 .container {
@@ -76,7 +76,7 @@ ul {
 }
 
 .section-label {
-  color: var(--gold);
+  color: var(--primary);
   font-family: var(--font-display);
   font-weight: 600;
   font-size: 1rem;
@@ -95,7 +95,7 @@ ul {
   content: '';
   width: 30px;
   height: 2px;
-  background: var(--gold);
+  background: var(--primary);
   display: inline-block;
 }
 
@@ -103,7 +103,7 @@ ul {
   font-family: var(--font-display);
   font-size: 2.4rem;
   font-weight: 700;
-  color: var(--chocolate);
+  color: var(--text-dark);
   text-align: center;
   margin-bottom: 0.5rem;
   line-height: 1.2;
@@ -133,39 +133,38 @@ ul {
 }
 
 .btn-primary {
-  background: var(--gold);
-  color: var(--chocolate);
-  box-shadow: var(--shadow-gold);
+  background: var(--primary);
+  color: var(--text-light);
+  box-shadow: var(--shadow-primary);
 }
 
 .btn-primary:hover {
-  background: var(--gold-dark);
+  background: var(--primary-dark);
   transform: translateY(-3px);
-  box-shadow: 0 8px 25px rgba(245, 166, 35, 0.4);
+  box-shadow: 0 8px 25px rgba(77, 182, 172, 0.4);
 }
 
 .btn-outline {
   background: transparent;
-  color: var(--gold);
-  border: 2px solid var(--gold);
+  color: var(--primary);
+  border: 2px solid var(--primary);
 }
 
 .btn-outline:hover {
-  background: var(--gold);
-  color: var(--chocolate);
+  background: var(--primary);
+  color: var(--text-light);
   transform: translateY(-3px);
 }
 
-.btn-chocolate {
-  background: var(--chocolate);
-  color: var(--gold);
-  box-shadow: var(--shadow);
+.btn-pink {
+  background: var(--pink);
+  color: var(--text-light);
+  box-shadow: 0 4px 20px rgba(244, 143, 177, 0.3);
 }
 
-.btn-chocolate:hover {
-  background: var(--chocolate-light);
+.btn-pink:hover {
+  background: var(--pink-dark);
   transform: translateY(-3px);
-  box-shadow: var(--shadow-lg);
 }
 
 /* Scroll Reveal */
@@ -221,12 +220,12 @@ ul {
   width: 50px;
   height: 50px;
   border-radius: 50%;
-  background: var(--gold);
-  color: var(--chocolate);
+  background: var(--primary);
+  color: var(--text-light);
   border: none;
   cursor: pointer;
   font-size: 1.2rem;
-  box-shadow: var(--shadow-gold);
+  box-shadow: var(--shadow-primary);
   z-index: 999;
   opacity: 0;
   visibility: hidden;
@@ -244,7 +243,7 @@ ul {
 }
 
 .back-to-top:hover {
-  background: var(--gold-dark);
+  background: var(--primary-dark);
   transform: translateY(-4px);
 }
 
@@ -267,7 +266,7 @@ ul {
 .shape:nth-child(1) {
   width: 80px;
   height: 80px;
-  background: var(--gold);
+  background: var(--primary);
   top: 10%;
   left: 5%;
   animation-delay: 0s;
@@ -276,7 +275,7 @@ ul {
 .shape:nth-child(2) {
   width: 50px;
   height: 50px;
-  background: var(--chocolate);
+  background: var(--pink);
   top: 60%;
   left: 8%;
   animation-delay: 1.5s;
@@ -285,7 +284,7 @@ ul {
 .shape:nth-child(3) {
   width: 60px;
   height: 60px;
-  background: var(--gold-light);
+  background: var(--yellow);
   top: 20%;
   right: 10%;
   animation-delay: 3s;
@@ -294,7 +293,7 @@ ul {
 .shape:nth-child(4) {
   width: 40px;
   height: 40px;
-  background: var(--chocolate-muted);
+  background: var(--primary-light);
   bottom: 30%;
   right: 15%;
   animation-delay: 4.5s;
@@ -303,7 +302,7 @@ ul {
 .shape:nth-child(5) {
   width: 100px;
   height: 100px;
-  background: var(--gold);
+  background: var(--pink);
   bottom: 10%;
   right: 30%;
   opacity: 0.08;

@@ -1,5 +1,5 @@
 .gallery {
-  background: var(--cream-light);
+  background: var(--pink-light);
 }
 
 .gallery-grid {
@@ -35,7 +35,7 @@
 .gallery-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(62, 39, 35, 0.4);
+  background: rgba(0, 137, 123, 0.4);
   display: flex;
   align-items: center;
   justify-content: center;

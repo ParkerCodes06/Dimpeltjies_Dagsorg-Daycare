@@ -9,7 +9,7 @@
 }
 
 .feature-card {
-  background: var(--cream-light);
+  background: var(--pink-light);
   padding: 36px 24px 32px;
   border-radius: var(--radius);
   text-align: center;
@@ -26,7 +26,7 @@
   left: 0;
   right: 0;
   height: 4px;
-  background: var(--gold);
+  background: var(--primary);
   transform: scaleX(0);
   transition: var(--transition);
 }
@@ -38,14 +38,14 @@
 .feature-card:hover {
   transform: translateY(-8px);
   box-shadow: var(--shadow-lg);
-  border-color: var(--gold-light);
+  border-color: var(--yellow);
 }
 
 .feature-icon-wrap {
   width: 70px;
   height: 70px;
   margin: 0 auto 20px;
-  background: var(--gold);
+  background: var(--primary);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -53,13 +53,13 @@
   font-family: var(--font-display);
   font-size: 1.8rem;
   font-weight: 700;
-  color: var(--chocolate);
+  color: var(--text-light);
   transition: var(--transition);
 }
 
 .feature-card:hover .feature-icon-wrap {
-  background: var(--chocolate);
-  color: var(--gold);
+  background: var(--primary-dark);
+  color: var(--text-light);
   transform: scale(1.1) rotate(-5deg);
 }
 
@@ -68,7 +68,7 @@
   font-size: 1.15rem;
   font-weight: 700;
   margin-bottom: 10px;
-  color: var(--chocolate);
+  color: var(--text-dark);
 }
 
 .feature-desc {
@@ -80,7 +80,7 @@
 /* Stats */
 .stats-section {
   margin-top: 80px;
-  background: linear-gradient(135deg, var(--chocolate) 0%, var(--chocolate-light) 100%);
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
   padding: 60px 0;
   position: relative;
   overflow: hidden;
@@ -112,7 +112,7 @@
   font-family: var(--font-display);
   font-size: 3rem;
   font-weight: 700;
-  color: var(--gold);
+  color: var(--primary);
   line-height: 1;
   margin-bottom: 8px;
   position: relative;
@@ -122,7 +122,7 @@
 .stat-number::after {
   content: '+';
   font-size: 1.5rem;
-  color: var(--gold-light);
+  color: var(--yellow);
   margin-left: 2px;
 }
 

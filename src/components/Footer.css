@@ -1,5 +1,5 @@
 .footer {
-  background: var(--chocolate);
+  background: var(--primary-dark);
   color: var(--text-light);
   padding: 60px 0 0;
 }
@@ -38,7 +38,7 @@
   font-family: var(--font-body);
   font-weight: 500;
   font-size: 0.7rem;
-  color: var(--gold);
+  color: var(--primary);
   text-transform: uppercase;
   letter-spacing: 1px;
 }
@@ -66,7 +66,7 @@
 }
 
 .footer-contact a:hover {
-  color: var(--gold);
+  color: var(--primary);
 }
 
 .footer-social {
@@ -88,8 +88,8 @@
 }
 
 .footer-social a:hover {
-  background: var(--gold);
-  color: var(--chocolate);
+  background: var(--primary);
+  color: var(--text-light);
   transform: translateY(-3px);
 }
 
@@ -97,7 +97,7 @@
   font-family: var(--font-display);
   font-size: 1.1rem;
   margin-bottom: 20px;
-  color: var(--gold);
+  color: var(--primary);
 }
 
 .footer-col ul li {
@@ -115,13 +115,13 @@
 
 .footer-col ul li a::before {
   content: '→';
-  color: var(--gold);
+  color: var(--primary);
   font-weight: 700;
   transition: var(--transition);
 }
 
 .footer-col ul li a:hover {
-  color: var(--gold);
+  color: var(--primary);
   transform: translateX(4px);
 }
 
@@ -152,7 +152,7 @@
 }
 
 .footer-heart {
-  color: var(--gold);
+  color: var(--primary);
   display: inline-block;
   animation: heartbeat 1.5s ease-in-out infinite;
 }

@@ -49,8 +49,8 @@
   position: absolute;
   top: 14px;
   left: 14px;
-  background: var(--gold);
-  color: var(--chocolate);
+  background: var(--primary);
+  color: var(--text-light);
   font-family: var(--font-display);
   font-weight: 600;
   font-size: 0.8rem;
@@ -68,7 +68,7 @@
   font-size: 1.2rem;
   font-weight: 700;
   margin-bottom: 10px;
-  color: var(--chocolate);
+  color: var(--text-dark);
 }
 
 .course-desc {
@@ -82,7 +82,7 @@
   display: flex;
   gap: 16px;
   font-size: 0.85rem;
-  color: var(--gold-dark);
+  color: var(--primary-dark);
   font-weight: 600;
 }
 

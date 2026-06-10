@@ -1,38 +1,47 @@
+import { useLanguage } from '../LanguageContext'
+import translations from '../i18n'
 import './Courses.css'
 
-const programs = [
-  {
-    img: 'https://images.unsplash.com/photo-1596464716127-f2a82984de30?w=500&q=80&auto=format',
-    title: 'Creative Arts & Crafts',
-    ageGroup: '2–4 Years',
-    schedule: 'Mon, Wed, Fri',
-    desc: 'Painting, drawing, and sensory play that sparks imagination and fine motor skills.',
-  },
-  {
-    img: 'https://images.unsplash.com/photo-1551958219-acbc608c6377?w=500&q=80&auto=format',
-    title: 'Reading & Discovery',
-    ageGroup: '3–5 Years',
-    schedule: 'Daily',
-    desc: 'Storytime, phonics, and hands-on exploration to build a love for learning.',
-  },
-  {
-    img: 'https://images.unsplash.com/photo-1576610616656-d3aa5d1f4534?w=500&q=80&auto=format',
-    title: 'Play & Movement',
-    ageGroup: '1–6 Years',
-    schedule: 'Daily',
-    desc: 'Structured games, music, and outdoor play for healthy physical development.',
-  },
-]
-
 export default function Courses() {
+  const { lang } = useLanguage()
+  const t = translations[lang].programs
+
+  const programs = [
+    {
+      img: 'https://images.unsplash.com/photo-1596464716127-f2a82984de30?w=500&q=80&auto=format',
+      title: lang === 'en' ? 'Creative Arts & Crafts' : 'Kreatiewe Kuns & Handwerk',
+      ageGroup: lang === 'en' ? '2–4 Years' : '2–4 Jaar',
+      schedule: lang === 'en' ? 'Mon, Wed, Fri' : 'Ma, Wo, Vr',
+      desc: lang === 'en'
+        ? 'Painting, drawing, and sensory play that sparks imagination and fine motor skills.'
+        : 'Verf, teken en sensoriese spel wat verbeelding en fyn motoriese vaardighede aanwakker.',
+    },
+    {
+      img: 'https://images.unsplash.com/photo-1551958219-acbc608c6377?w=500&q=80&auto=format',
+      title: lang === 'en' ? 'Reading & Discovery' : 'Lees & Ontdekking',
+      ageGroup: lang === 'en' ? '3–5 Years' : '3–5 Jaar',
+      schedule: lang === 'en' ? 'Daily' : 'Daagliks',
+      desc: lang === 'en'
+        ? 'Storytime, phonics, and hands-on exploration to build a love for learning.'
+        : 'Storietyd, fonieke en praktiese verkenning om n liefde vir leer te bou.',
+    },
+    {
+      img: 'https://images.unsplash.com/photo-1576610616656-d3aa5d1f4534?w=500&q=80&auto=format',
+      title: lang === 'en' ? 'Play & Movement' : 'Speel & Beweging',
+      ageGroup: lang === 'en' ? '1–5 Years' : '1–5 Jaar',
+      schedule: lang === 'en' ? 'Daily' : 'Daagliks',
+      desc: lang === 'en'
+        ? 'Structured games, music, and outdoor play for healthy physical development.'
+        : 'Gestruktureerde speletjies, musiek en buitespel vir gesonde fisiese ontwikkeling.',
+    },
+  ]
+
   return (
     <section className="section courses">
       <div className="container">
-        <h5 className="section-label reveal">Our Programs</h5>
-        <h2 className="section-title reveal">Fun-Filled Learning Programs</h2>
-        <p className="section-subtitle reveal">
-          Age-appropriate programs designed to nurture curiosity, creativity, and confidence.
-        </p>
+        <h5 className="section-label reveal">{t.label}</h5>
+        <h2 className="section-title reveal">{t.title}</h2>
+        <p className="section-subtitle reveal">{t.subtitle}</p>
         <div className="courses-grid">
           {programs.map((p, i) => (
             <div key={p.title} className="course-card reveal" style={{ animationDelay: `${i * 0.15}s` }}>
@@ -56,12 +65,9 @@ export default function Courses() {
                   </div>
                 </div>
               </div>
-              <a href="/contact" className="btn btn-primary course-btn">Enroll Now</a>
+              <a href="/contact" className="btn btn-primary course-btn">{lang === 'en' ? 'Enroll Now' : 'Skryf Nou In'}</a>
             </div>
           ))}
-        </div>
-        <div className="courses-footer reveal">
-          <a href="/classes" className="btn btn-outline">View All Programs</a>
         </div>
       </div>
     </section>

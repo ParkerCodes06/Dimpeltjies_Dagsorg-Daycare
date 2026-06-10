@@ -1,5 +1,5 @@
 .team {
-  background: var(--cream-light);
+  background: var(--pink-light);
 }
 
 .team-grid {
@@ -21,7 +21,7 @@
 .team-card:hover {
   transform: translateY(-8px);
   box-shadow: var(--shadow-lg);
-  border-bottom-color: var(--gold);
+  border-bottom-color: var(--primary);
 }
 
 .team-avatar {
@@ -49,7 +49,7 @@
   font-size: 1.1rem;
   font-weight: 700;
   margin-bottom: 6px;
-  color: var(--chocolate);
+  color: var(--text-dark);
 }
 
 .team-role {
@@ -61,7 +61,7 @@
 
 .team-email {
   font-size: 0.8rem;
-  color: var(--gold);
+  color: var(--primary);
   font-weight: 600;
   display: inline-flex;
   align-items: center;
@@ -70,7 +70,7 @@
 }
 
 .team-email:hover {
-  color: var(--gold-dark);
+  color: var(--primary-dark);
 }
 
 @media (max-width: 768px) {

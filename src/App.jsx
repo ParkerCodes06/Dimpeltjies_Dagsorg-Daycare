@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import { Routes, Route, useLocation } from 'react-router-dom'
+import { LanguageProvider } from './LanguageContext'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import Home from './pages/Home'
@@ -96,7 +97,7 @@ function CounterAnimation() {
 
 export default function App() {
   return (
-    <>
+    <LanguageProvider>
       <ScrollToTop />
       <ScrollReveal />
       <CounterAnimation />
@@ -111,6 +112,6 @@ export default function App() {
         </Routes>
       </main>
       <Footer />
-    </>
+    </LanguageProvider>
   )
 }
