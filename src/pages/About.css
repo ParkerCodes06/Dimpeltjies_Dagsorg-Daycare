@@ -228,3 +228,24 @@
     font-size: 2rem;
   }
 }
+
+@media (max-width: 480px) {
+  .page-hero {
+    padding: 40px 0;
+  }
+  .page-hero h1 {
+    font-size: 1.5rem;
+  }
+  .about-features {
+    grid-template-columns: 1fr;
+  }
+  .about-intro-content p {
+    font-size: 0.9rem;
+  }
+  .timeline-content {
+    padding: 14px 16px;
+  }
+  .timeline-year {
+    font-size: 1rem;
+  }
+}

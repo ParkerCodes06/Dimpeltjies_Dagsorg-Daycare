@@ -161,15 +161,22 @@
   margin-top: 8px;
   font-size: 0.8rem;
   color: rgba(255, 255, 255, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  flex-wrap: wrap;
 }
 
-.footer-made-link {
+.footer-made-link,
+.footer-email-link {
   color: var(--primary-light);
   font-weight: 600;
   transition: var(--transition);
 }
 
-.footer-made-link:hover {
+.footer-made-link:hover,
+.footer-email-link:hover {
   color: var(--primary);
   text-decoration: underline;
 }
@@ -186,5 +193,17 @@
   }
   .footer-desc {
     max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 50px 0 20px;
+  }
+  .footer-made-by {
+    font-size: 0.7rem;
+  }
+  .footer-bottom {
+    font-size: 0.75rem;
   }
 }

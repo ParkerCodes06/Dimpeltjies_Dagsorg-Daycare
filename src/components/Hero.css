@@ -182,3 +182,28 @@
   .badge-1 { top: 5%; right: 5%; }
   .badge-2 { bottom: 10%; left: 5%; }
 }
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 40px 0 50px;
+  }
+  .hero-title {
+    font-size: 1.6rem;
+  }
+  .hero-desc {
+    font-size: 0.95rem;
+  }
+  .hero-img {
+    max-width: 260px;
+  }
+  .hero-badge {
+    font-size: 0.7rem;
+    padding: 6px 12px;
+  }
+  .badge-1 { top: 3%; right: 3%; }
+  .badge-2 { bottom: 5%; left: 3%; }
+  .hero-btns .btn {
+    font-size: 0.85rem;
+    padding: 12px 24px;
+  }
+}

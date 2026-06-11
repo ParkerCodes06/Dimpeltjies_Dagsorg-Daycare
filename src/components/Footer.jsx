@@ -61,6 +61,8 @@ export default function Footer() {
           <p className="footer-made-by">
             Made by{' '}
             <a href="mailto:senyokod@gmail.com" className="footer-made-link">ParkerDoesIT</a>
+            {' '}&mdash;{' '}
+            <a href="mailto:senyokod@gmail.com" className="footer-email-link">senyokod@gmail.com</a>
           </p>
         </div>
       </div>

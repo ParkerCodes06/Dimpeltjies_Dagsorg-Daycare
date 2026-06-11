@@ -141,3 +141,23 @@
   .arrow-left { left: 5px; }
   .arrow-right { right: 5px; }
 }
+
+@media (max-width: 480px) {
+  .testimonial-slide {
+    padding: 24px 16px;
+  }
+  .testimonial-text {
+    font-size: 0.9rem;
+  }
+  .testimonial-quote {
+    font-size: 3rem;
+  }
+  .testimonial-arrow {
+    width: 36px;
+    height: 36px;
+  }
+  .testimonial-arrow svg {
+    width: 18px;
+    height: 18px;
+  }
+}

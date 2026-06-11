@@ -136,3 +136,26 @@
     display: none;
   }
 }
+
+@media (max-width: 480px) {
+  .tab-btn {
+    padding: 10px 18px;
+    font-size: 0.8rem;
+  }
+  .schedule-header,
+  .schedule-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+    padding: 12px 16px;
+  }
+  .schedule-header span:not(:first-child),
+  .schedule-row span:not(:first-child) {
+    display: none;
+  }
+  .activity-card {
+    padding: 20px 16px;
+  }
+  .activity-card h3 {
+    font-size: 1rem;
+  }
+}
